@@ -13,7 +13,7 @@ redirect_from:
 I'm a postdoctoral researcher at <a href="https://www.wzhanglab.site/" style="color: blue;text-decoration: none;" target="_blank">CLEAR Lab</a>. Currently, I focus on rigorous **robot learning system design**:
 
 - Dexterous Hands and Tactile Sensing (Tron2 Dual Arm + Brainco Revo 3 Hand + Tujian Tactile Glove);
-- Agentic Robotics;
+- Robot-Use Agent (RUA);
 - <a href="https://arxiv.org/abs/2607.00836" style="color: blue;text-decoration: none;" target="_blank">World (action) models</a>.
 
 </div>
