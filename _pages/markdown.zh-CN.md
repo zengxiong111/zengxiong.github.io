@@ -10,7 +10,7 @@ author_profile: true
 <div class="bio-timeline">
 <div class="bio-stage">我于 2020 年获得<a href="http://english.hust.edu.cn/" target="_blank">华中科技大学</a>自动化专业学士学位，本科导师为<a href="http://yy311.github.io/" target="_blank">袁烨</a>教授。</div>
 <div class="bio-stage">毕业后，我与本科导师及滑铁卢大学的<a href="https://uwaterloo.ca/applied-mathematics/profiles/jun-liu" target="_blank">刘军</a>教授合作研究了一年。</div>
-<div class="bio-stage">我于 2026 年获得密歇根大学电气与计算机工程系博士学位，导师为<a href="https://web.eecs.umich.edu/~necmiye/" target="_blank">Necmiye Ozay</a> 教授。</div>
+<div class="bio-stage">我于 2026 年获得<a href="https://umich.edu/" target="_blank">密歇根大学</a><a href="https://ece.engin.umich.edu/" target="_blank">电气与计算机工程</a>博士学位，导师为<a href="https://web.eecs.umich.edu/~necmiye/" target="_blank">Necmiye Ozay</a> 教授。</div>
 </div>
 
 我出生并成长于中国湖南<a href="https://en.wikipedia.org/wiki/Loudi" target="_blank">娄底</a>。

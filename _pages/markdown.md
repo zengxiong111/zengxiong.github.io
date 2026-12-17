@@ -14,7 +14,7 @@ redirect_from:
 <div class="bio-timeline">
 <div class="bio-stage">I obtained my bachelor's degree from the Automation Department of <a href="http://english.hust.edu.cn/" target="_blank">Huazhong University of Science and Technology</a> in 2020, where I was advised by Prof. <a href="http://yy311.github.io/" target="_blank">Ye Yuan</a>.</div>
 <div class="bio-stage">After graduation, I took a gap year with my undergraduate advisor and Prof. <a href="https://uwaterloo.ca/applied-mathematics/profiles/jun-liu" target="_blank">Jun Liu</a> from University of Waterloo.</div>
-<div class="bio-stage">I got my Ph.D. degree in UMich ECE department in 2026, advised by Prof. <a href="https://web.eecs.umich.edu/~necmiye/" target="_blank">Necmiye Ozay</a>.</div>
+<div class="bio-stage">I earned my Ph.D. in <a href="https://ece.engin.umich.edu/" target="_blank">Electrical and Computer Engineering</a> from the <a href="https://umich.edu/" target="_blank">University of Michigan</a> in 2026, advised by Prof. <a href="https://web.eecs.umich.edu/~necmiye/" target="_blank">Necmiye Ozay</a>.</div>
 </div>
 
 

@@ -23,7 +23,7 @@ repository               : "academicpages/academicpages.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "zx.jpg"
+  avatar           : "zx-marathon-avatar.webp"
   name             : "Xiong Zeng (曾雄)"
   # pronouns         : # example: "she/her"  
   # bio              : "I'm a postdoc for robot learning."
