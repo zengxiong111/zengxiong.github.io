@@ -15,8 +15,6 @@ author_profile: true
 
 我出生并成长于中国湖南<a href="https://en.wikipedia.org/wiki/Loudi" target="_blank">娄底</a>。
 
-## 其他
-
 我喜欢越野跑，无论白天还是夜晚，人们常能在安娜堡的山间小径上找到我。我的全程马拉松最好成绩是在 2022 年 Indianapolis Monumental Marathon 创造的 03:28:08。我与朋友们一起完成过两次<a href="https://www.nps.gov/grca/planyourvisit/index.htm" target="_blank">大峡谷</a>的<a href="https://www.alltrails.com/explore/recording/rim2rim2rim--2" target="_blank">南北缘往返（Rim-to-Rim-to-Rim，R2R2R）</a>跑。
 
 > “士不可以不弘毅，任重而道远。非淡泊无以明志，非宁静无以致远。从群众中来，到群众中去。”
