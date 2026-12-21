@@ -7,11 +7,11 @@ main:
     title_zh: "论文"
     url: /publications/
 
-  - title: "Teaching"
+  - title: "Teaching & Resources"
     title_zh: "教学"
     url: /teaching/
 
-  - title: "Bio and Service"
+  - title: "Bio & Services"
     title_zh: "个人简介与学术服务"
     url: /markdown/
 

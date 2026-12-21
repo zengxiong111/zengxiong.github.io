@@ -1,5 +1,5 @@
 ---
-browser_title: "Bio and Service"
+browser_title: "Bio & Services"
 description: "Xiong Zeng's education, personal interests, and academic service, including journal and conference reviewing and technical committees."
 permalink: /markdown/
 author_profile: true
@@ -19,9 +19,6 @@ redirect_from:
 
 
 I was born and grew up in <a href="https://en.wikipedia.org/wiki/Loudi" target="_blank">Loudi</a>, Hunan (湖南娄底), China.
-
-
-## Misc
 
 I like trail running, and people can often find me on the trails and hills in Ann Arbor, day or night. My personal best record for the full marathon is 03:28:08 in the Indianapolis Monumental Marathon 2022. I have completed 2 <a href="https://www.alltrails.com/explore/recording/rim2rim2rim--2" target="_blank">Rim-to-Rim-to-Rim (R2R2R)</a> runs in the great <a href="https://www.nps.gov/grca/planyourvisit/index.htm" target="_blank">Grand Canyon</a> with my friends.
 
