@@ -14,3 +14,7 @@ main:
   - title: "Bio and Service"
     title_zh: "个人简介与学术服务"
     url: /markdown/
+
+  - title: "Blog"
+    title_zh: "博客"
+    url: /blog/

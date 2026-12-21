@@ -3,22 +3,18 @@
 {% if page.url contains '/zh-CN/' %}
   {% assign is_chinese = true %}
 {% endif %}
-{% assign current_nav_url = page.url | replace: '/zh-CN/', '/' %}
-{% assign home_url = '/' %}
+{% include page-translations.html %}
+{% assign current_nav_url = english_url %}
+{% if page.collection == 'posts' %}
+  {% assign current_nav_url = '/blog/' %}
+{% endif %}
 {% if is_chinese %}
   {% assign home_url = '/zh-CN/' %}
-  {% assign alternate_url = current_nav_url %}
+  {% assign alternate_url = english_page.url | default: '/' %}
 {% else %}
-  {% assign alternate_url = current_nav_url | append: 'zh-CN/' %}
+  {% assign home_url = '/' %}
+  {% assign alternate_url = chinese_page.url | default: '/zh-CN/' %}
 {% endif %}
-{% assign alternate_page = site.pages | where: 'url', alternate_url | first %}
-{% unless alternate_page %}
-  {% if is_chinese %}
-    {% assign alternate_url = '/' %}
-  {% else %}
-    {% assign alternate_url = '/zh-CN/' %}
-  {% endif %}
-{% endunless %}
 
 <div class="masthead">
   <div class="masthead__inner-wrap">

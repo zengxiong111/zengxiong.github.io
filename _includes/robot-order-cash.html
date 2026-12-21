@@ -1,0 +1,37 @@
+{% assign cn = false %}
+{% if page.lang == 'zh-CN' %}{% assign cn = true %}{% endif %}
+<div class="order-cash" id="order-cash">
+  <div class="order-controls" hidden>
+    <div>
+      <label for="order-count">{% if cn %}同时开工的套数{% else %}Workstations in the batch{% endif %}</label>
+      <output for="order-count" id="order-count-value">10</output>
+      <input id="order-count" type="range" min="1" max="50" value="10">
+    </div>
+    <div>
+      <label for="order-deposit">{% if cn %}方案 B 的首付比例{% else %}Plan B deposit{% endif %}</label>
+      <output for="order-deposit" id="order-deposit-value">50%</output>
+      <input id="order-deposit" type="range" min="10" max="70" step="5" value="50">
+    </div>
+  </div>
+  <table>
+    <caption>{% if cn %}各阶段累计净现金流（人民币元）{% else %}Cumulative cash by stage (CNY){% endif %}</caption>
+    <thead>
+      <tr>
+        <th scope="col">{% if cn %}收款比例{% else %}Payment split{% endif %}</th>
+        <th scope="col">{% if cn %}方案 A{% else %}Plan A{% endif %}<span>20% / 0% / 80%</span></th>
+        <th scope="col">{% if cn %}方案 B{% else %}Plan B{% endif %}<span id="order-split">50% / 30% / 20%</span></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><th scope="row">{% if cn %}签约收款{% else %}Deposit{% endif %}</th><td>+400,000</td><td>+1,000,000</td></tr>
+      <tr><th scope="row">{% if cn %}采购硬件{% else %}Hardware{% endif %}</th><td>−600,000</td><td>0</td></tr>
+      <tr><th scope="row">{% if cn %}出厂验收{% else %}Factory acceptance{% endif %}</th><td>−600,000</td><td>+600,000</td></tr>
+      <tr><th scope="row">{% if cn %}现场部署{% else %}Installation{% endif %}</th><td>−1,000,000</td><td>+200,000</td></tr>
+      <tr><th scope="row">{% if cn %}终验收款{% else %}Final payment{% endif %}</th><td>+600,000</td><td>+600,000</td></tr>
+    </tbody>
+    <tfoot aria-live="polite" aria-atomic="true">
+      <tr><th scope="row">{% if cn %}最大垫资{% else %}Peak funding gap{% endif %}</th><td>1,000,000</td><td>0</td></tr>
+    </tfoot>
+  </table>
+</div>
+<script defer src="{{ '/assets/js/robot-order-cash.js' | relative_url }}"></script>

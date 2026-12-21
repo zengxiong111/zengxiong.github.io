@@ -50,10 +50,7 @@
   <meta property="og:description" content="{{ seo_description }}">
 {% endif %}
 
-{% assign english_url = page.url | replace: '/zh-CN/', '/' %}
-{% assign chinese_url = english_url | append: 'zh-CN/' %}
-{% assign english_page = site.pages | where: 'url', english_url | first %}
-{% assign chinese_page = site.pages | where: 'url', chinese_url | first %}
+{% include page-translations.html %}
 {% if english_page and chinese_page %}
   <link rel="alternate" hreflang="en" href="{{ english_url | prepend: seo_url }}">
   <link rel="alternate" hreflang="zh-CN" href="{{ chinese_url | prepend: seo_url }}">

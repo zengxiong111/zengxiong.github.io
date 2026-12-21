@@ -1,0 +1,13 @@
+---
+layout: single
+---
+
+{% include page-language.html %}
+{% assign entries = site.posts | where: 'lang', page_language %}
+{% for entry in entries %}
+  <article class="blog-entry">
+    {% include blog-date.html date=entry.date %}
+    <h2><a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a></h2>
+    <p>{{ entry.excerpt | strip_html | escape }}</p>
+  </article>
+{% endfor %}

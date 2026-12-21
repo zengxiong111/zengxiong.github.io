@@ -1,0 +1,32 @@
+---
+layout: default
+---
+
+{% include page-language.html %}
+{% if page_language == 'zh-CN' %}
+  {% assign blog_url = '/blog/zh-CN/' %}
+{% else %}
+  {% assign blog_url = '/blog/' %}
+{% endif %}
+
+<div id="main" role="main">
+  {% include sidebar.html %}
+  <article class="page blog-post">
+    <div class="page__inner-wrap">
+      <header>
+        <div class="blog-meta">
+          <a href="{{ blog_url | relative_url }}">{% if page_language == 'zh-CN' %}博客{% else %}Blog{% endif %}</a>
+          <span aria-hidden="true"> · </span>
+          {% include blog-date.html date=page.date %}
+        </div>
+        <h1 class="page__title">{{ page.title | escape }}</h1>
+      </header>
+      <div class="page__content">
+        {{ content }}
+        <footer class="blog-end">
+          <a href="{{ blog_url | relative_url }}">{% if page_language == 'zh-CN' %}← 返回博客{% else %}← Back to Blog{% endif %}</a>
+        </footer>
+      </div>
+    </div>
+  </article>
+</div>

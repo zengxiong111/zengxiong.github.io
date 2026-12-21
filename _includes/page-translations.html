@@ -1,0 +1,8 @@
+{% assign translations = site.pages %}
+{% if page.collection == 'posts' %}
+  {% assign translations = site.posts %}
+{% endif %}
+{% assign english_url = page.url | replace: '/zh-CN/', '/' %}
+{% assign chinese_url = english_url | append: 'zh-CN/' %}
+{% assign english_page = translations | where: 'url', english_url | first %}
+{% assign chinese_page = translations | where: 'url', chinese_url | first %}
