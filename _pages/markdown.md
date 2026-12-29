@@ -20,7 +20,7 @@ redirect_from:
 
 I was born and grew up in <a href="https://en.wikipedia.org/wiki/Loudi" target="_blank">Loudi</a>, Hunan (湖南娄底), China.
 
-I like trail running, and people can often find me on the trails and hills in Ann Arbor, day or night. My personal best record for the full marathon is 03:28:08 in the Indianapolis Monumental Marathon 2022. I’ve run the <a href="https://www.nps.gov/grca/planyourvisit/index.htm" target="_blank">Grand Canyon</a>’s <a href="https://www.alltrails.com/explore/recording/rim2rim2rim--2" target="_blank">Rim-to-Rim-to-Rim (R2R2R)</a> route twice with friends. AllTrails lists the route at 76.26 km with 4,172 m of elevation gain.
+I like trail running, and people can often find me on the trails and hills in Ann Arbor, day or night. My personal best record for the full marathon is 03:28:08 in the Indianapolis Monumental Marathon 2022. I’ve run the <a href="https://www.nps.gov/grca/planyourvisit/index.htm" target="_blank">Grand Canyon</a>’s <a href="https://www.alltrails.com/explore/recording/rim2rim2rim--2" target="_blank">Rim-to-Rim-to-Rim</a> (R2R2R, 76.26 km with 4,172 m of elevation gain) twice with friends.
 
 > “士不可以不弘毅，任重而道远。非淡泊无以明志，非宁静无以致远。从群众中来，到群众中去。”
 
